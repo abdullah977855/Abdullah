@@ -48,3 +48,18 @@ Cookies
 Web API browser ke banaye huwe wo tools hain jo JavaScript ke paas khud nahi hote, lekin browser JavaScript ko ijazat deta hai ke wo in tools ko apne code me likh kar use kar sake.
 
 Axios vs Fetch
+
+
+
+
+Quick Summary Table
+
+Unary Operator:
+Operator	Naam	Kaam	Example
++	Unary Plus	Number mein convert karna	+"5" → 5
+-	Unary Minus	Sign change karna	-(5) → -5
+++	Increment	1 jama karna	x++
+--	Decrement	1 kam karna	x--
+!	Logical NOT	True/False ulta karna	!true → false
+typeof	Typeof	Data type batana	typeof 5 → "number"
+delete	Delete	Object property hatana	delete obj.key
